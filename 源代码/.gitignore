@@ -1,0 +1,8 @@
+# 运行产物 / 打包产物 / 缓存
+output/
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.spec.bak
