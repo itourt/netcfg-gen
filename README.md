@@ -1,5 +1,11 @@
 # 网络配置生成器 netcfg-gen
 
+[![Python](https://img.shields.io/badge/Python-3.13-blue)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)](https://learn.microsoft.com/windows/)
+[![eNSP](https://img.shields.io/badge/Huawei-eNSP-red)]()
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Version](https://img.shields.io/badge/version-2.0-orange)]()
+
 一个把「Excel 里的网络方案」变成「华为 eNSP 可用的设备配置」的桌面工具。
 
 **填一张 Excel，剩下的配置生成、下发、验证交给它。**
